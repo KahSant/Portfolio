@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>KaH - Portfólio </title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    </head>
+    <body>
+
+        <!--CABECALHO   --> 
+
+        <header id="inicio">
+            <div class="topo"></div>
+            
+            <!--titulo  --> 
+                <h1> OII ♡ PODE ME CHAMAR DE</h1>
+                <div id="logo" >
+                    <img src="imagens/logo.gif" alt="logo escrito kah em pixel gif"  >
+                </div>
+        </header>
+
+        <!--NAVEGACAO --> 
+
+            <nav>
+                <ul class="navegacao">
+                    <li><a href="#inicio">
+                        <span class="material-icons icon">home</span>
+                        <span class="nav-texto">Início</span>
+                    </a></li>
+
+                    <li><a href="#sobre">
+                        <span class="material-icons icon">person</span>
+                        <span class="nav-texto"> Sobre mim</span>
+                    </a></li>
+
+                    <li><a href="#formacao">
+                        <span class="material-icons icon">school</span>
+                        <span class="nav-texto"> Formação</span>
+                    </a></li>
+
+                    <li><a href="#portfolio">
+                        <span class="material-icons icon">folder</span>
+                        <span class="nav-texto"> Meus trabalhos</span>
+                    </a></li>
+
+                    <li><a href="#contato">
+                        <span class="material-icons icon">alternate_email</span>
+                        <span class="nav-texto"> Contato</span>
+                    </a></li>
+                </ul>
+            </nav>   
+        <br>
+
+        <!--conteudo principal  --> 
+
+        <main>
+            
+            <!--SOBRE-->
+
+            <div id="sobre" class="section1"> 
+                <div class="texto">
+                    <h2>Um pouquinho sobre mim</h2>
+                    <br>
+                    <p>Me chamo Kálytha, mas normalmente me chamam de Kah, então meio que virou o meu apelido e assinatura.<br>Sou brasileira, nascida no interior do ES em 2004.
+                    <br><br>
+                    <small class="small">Sim, sou uma criança da  Geração Z</small> 
+                    <br><br>
+                    E claro como qualquer criança dessa época cresci brincando na rua com os primos, assistindo a desenho em canais abertos e tendo acesso ao <b>boom</b> da era de infomática.<br><br> Foi daí que veio o meu interesse por esse mundo.</p>
+                    <br>
+                    <p>Sou completamente apaixonada por arte e tecnologia então,<br>porque não juntar as duas coisas que mais amo? </p>
+                </div>
+
+                <!--logo --> 
+
+                <div class="sobre-imagem">
+                    <img src="imagens/animacao1.gif" alt="gif menina de cabelo roxo" width="100%" >
+                </div>
+            </div>  
+
+            <!--FORMACAO-->
+            
+            <div id="formacao" class="section2"> 
+                <div class="texto">
+                    <h2>Formação</h2>
+                    <br>
+
+                    <div class="cards-formacao">
+                        <div class="card">
+                            <span class="material-icons">school</span>
+                            <h3>Ciências da Computação</h3>
+                            <p>2º ano · Bacharelado · Uninter</p>
+                        </div>
+
+                        <div class="card">
+                            <span class="material-icons">draw</span>
+                            <h3>Pixel Art</h3>
+                            <p>Certificado · Domeskita · Daniel Benítez</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--PORTFOLIO-->
+
+            <div id="portfolio" class="section2">
+                <div class="texto"> 
+                    <h2>Meus trabalhos</h2> 
+                    <br>
+
+                    <button id="botao">ver mais</button>
+                    
+                    <div class="sobre-imagem">
+                        <img src="imagens/ghost.gif" alt="gif de fantasma em pixel art" width="30%" >
+                    </div>
+                </div>
+            </div>
+            
+            <!--CONTATO-->
+
+            <div id="contato" class="section3">
+                <div class="texto"> 
+                    <h2>Contato</h2>
+                    <br>
+                    <p>  Se quiser entrar em contato comigo pode me mandar um email   </p>
+                </div>
+
+                <!--formulario -->
+
+                <form id="caixaEmail">
+                    <input type="text" id="nome" placeholder="Nome" required>
+                    <input type="email" id="email" placeholder="Email" required>
+                    <textarea id="mensagem" placeholder="Digite sua mensagem" required></textarea>
+                    <button class= "enviar"type="submit">Enviar</button>      
+                </form>
+
+                <div><p id="msg"></p></div>
+        
+            </div>  
+
+        </main>
+
+        <!--RODAPE  --> 
+
+        <footer id="rodape">
+            Todas as imagens foram produzidas por mim. 
+        </footer>
+
+    
+    
+    </body>
+</html>
